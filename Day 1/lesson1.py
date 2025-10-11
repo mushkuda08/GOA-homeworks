@@ -1,54 +1,29 @@
-from turtle import *
+name = "Davit"
+print (name)
 
+Lastname= "Mushkudiani"
+print (Lastname)
 
-#we want to paint a house
+age = 15
+print(age)
 
-#step 1: draw a square
-width(7)
-color("blue")
-forward (200)
-left(90)
-
-forward(200)
-left(90)
-
-forward(200)
-left(90)
-
-forward(200)
-left(90)
-#end of square
-
-#drawing door
-
-forward(70)
-color("yellow")
-begin_fill()
-left(90)
-forward(120)
-right(90)
-forward(60)
-right(90)
-forward(120)
-end_fill()
-
-
-penup()
-goto(200, 200)
-pendown()
-
-color("red")
-begin_fill()
-right(150)
-forward(200)
-left(120)
-forward(200)
-end_fill()
- 
+height = 1.78
+print(height)
 
 
 
+# integer (int)
+num = 10
+print(num)
 
+# float
+pi = 3.14
+print(pi)
 
+# string (str)
+text = "Hello, everyone"
+print(text)
 
-exitonclick()
+# tuple
+coordinates = (10, 20)
+print (coordinates)
